@@ -1,7 +1,9 @@
-Những ưu điểm vượt trội của chất liệu Foam là gì?
 Trong ngành sản xuất đệm, bên cạnh các loại đệm cao su, đệm lò xo, đệm bông ép, chúng ta không thể quên đi những chiếc đệm làm từ chất liệu Foam. Sở hữu hàng loạt đặc điểm nổi bật, chất liệu Foam được ứng dụng rộng rãi để mang đến những điều tuyệt vời cho giấc ngủ của bất kỳ ai.
+![nhung uu diem vuot troi cua chat lieu foam](https://sv1.uphinhnhanh.com/images/2018/04/16/nhung-dac-diem-noi-troi-cua-chat-lieu-foam-2.jpg)
+
 ## 1. Chất liệu Foam là gì?
 [Chất liệu Foam](https://demxinh.vn/cung-tim-hieu-chat-lieu-foam-la-gi/) là một dạng chất liệu nhẹ được tạo thành từ nhiều bọt khí ở trạng hái lỏng hoặc rắn. Thông thường mọi người gọi nó là bọt xốp Rubber foam-closed (cao su xốp). Nó có thể được xem giống như là một dạng keo. Để sản xuất đệm, người ta sử dụng bọt Foam dạng rắn. Loại bọt Foam này được sản xuất và đưa vào sử dụng từ những năm đầu tiên của thế kỷ XX, ngày nay nó được ứng dụng rất nhiều trong nghành sản xuất đệm nổi tiếng nhất là [đệm Nhật Bản](https://demxinh.vn/category/dem-nhat-ban/) và nhiều thương hiệu đệm nổi tiếng trên thế giới .
+![uu diem cua foam la gi](https://sv1.uphinhnhanh.com/images/2018/04/16/nhung-dac-diem-noi-troi-cua-chat-lieu-foam-1.jpg)
 ## 2. Những đặc điểm nổi bật của chất liệu Foam là gì?
 Siêu nhẹ
 Foam là một loại vật liệu siêu nhẹ. Chính vì vậy, những chiếc đệm được làm từ chất liệu này luôn sở hữu kích thước gọn nhẹ, trọng lượng tối ưu. Trọng lượng siêu nhẹ này vừa giúp người sử dụng dễ dàng di chuyển cũng như tạo điều kiện thuận lợi cho quá trình vệ sinh và bảo quản định kỳ diễn ra dễ dàng.
